@@ -3,10 +3,12 @@
 - follow quickstart to create bookshelf site ( https://gohugo.io/overview/quickstart/ )
 
 # tendermint
-- tendermint (https://github.com/tendermint/tendermint)
+tendermint (https://github.com/tendermint/tendermint)
+
 ## config to run 3 nodes
-assign 3 more IPs to your network interface, eg., 10.0.0.11; 10.0.0.12 and 10.0.0.13
-patch this if you want to run 3 nodes on a single pc: https://github.com/baabeetaa/tendermint/commit/a72304329249a0a9ec33d895da51e15117ec1d7e
+if you want to run 3 nodes on a single pc without docker or VM: 
+- assign 3 more IPs to your network interface, eg., 10.0.0.11; 10.0.0.12 and 10.0.0.13
+- patch this https://github.com/baabeetaa/tendermint/commit/a72304329249a0a9ec33d895da51e15117ec1d7e
 
 ## config
 
