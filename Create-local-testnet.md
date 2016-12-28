@@ -1,6 +1,7 @@
 # hugo blog
 - get/install hugo (https://github.com/spf13/hugo)
 - follow quickstart to create bookshelf site ( https://gohugo.io/overview/quickstart/ )
+![](http://i.imgur.com/JILL2xb.png)
 
 # tendermint
 tendermint (https://github.com/tendermint/tendermint)
@@ -260,6 +261,11 @@ priv_validator.json
 # glogchain
 - clone glogchain
 - edit https://github.com/baabeetaa/glogchain/blob/master/config.json to change path to hugo content folder
+- run glogchain
+![](http://i.imgur.com/CoqonA3.png)
+- start tendermint testnet ( 3 nodes)
+![](http://i.imgur.com/rdpRVjh.png)
+
 
 
 # test create new post with tmsp-cli
@@ -267,5 +273,8 @@ priv_validator.json
 ```
 tmsp-cli --address tcp://10.0.0.11:46658 --tmsp grpc --verbose append_tx "{\"Type\": \"PostOperation\" , \"Operation\" : {\"Title\": \"Title1\", \"Body\": \"Body1\", \"Author\": \"Author1\"} }"
 ```
+
+![](http://i.imgur.com/YsQ6oP8.png)
+
 
 
