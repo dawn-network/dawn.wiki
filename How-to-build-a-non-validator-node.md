@@ -1,6 +1,6 @@
 Build your non-validator node and join to our testnet. It can run on local PC, and you dont need a public IP address to run a non-validator node.
 
-Config Tendermint:
+Config Tendermint:  Make sure to name your node and specify your machine's public IP address.  While not needed, our router really does make this quite convenient.  
 
 config.toml
 ```
