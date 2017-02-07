@@ -1,21 +1,21 @@
-Build your non-validator node and join to our testnet. It can run on local PC, and you dont need a public IP address to run a non-validator node.
+Build your non-validator node and join to our testnet. It can run on local PC, and you dont need a public IP address to run a non-validator node.  This enables you to rapidly develop software against our back end.  
 
-Config Tendermint:  Make sure to name your node and specify your machine's public IP address.  While not needed, our router really does make this quite convenient.  
-
-config.toml
+1. Tendermint Configuration
+~/.tendermint/config.toml
 ```
-proxy_app = "tcp://10.0.0.11:46658"
+proxy_app = "tcp://127.0.0.1:46658"
 abci = "grpc"
 moniker = "yourname"
-node_laddr = "tcp://10.0.0.11:46656"
+node_laddr = "tcp://127.0.0.1:46656"
 seeds = "51.15.47.174:46656,163.172.170.188:46656,138.201.198.169:46656,138.201.198.173:46656,138.201.198.175:46656,144.217.81.37:46656,96.9.90.100:46656"
 fast_sync = true
 db_backend = "leveldb"
 log_level = "notice"
-rpc_laddr = "tcp://10.0.0.11:46657"
+rpc_laddr = "tcp://127.0.0.1:46657"
 ```
 
-genesis.json
+2. Genesis 
+~/.tendermint/genesis.json
 ```
 {
 	"app_hash": "",
@@ -90,5 +90,16 @@ genesis.json
 }
 ```
 
-delete the priv_validator.json
+3. Mark yourself as non-validator
+delete ~/.tendermint/priv_validator.json
+
+4. run ~/.glogchain/glogchain
+systemctl start glogchain
+systemctl enable glogchain (assuming you want glogchain to start as a system service on your PC)
+
+5. run tendermint
+systemctl start tendermint
+systemctl enable tendermint (assuming you want tendermint to start as a system service on your PC)
+
+
 
