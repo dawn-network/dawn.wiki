@@ -1,3 +1,4 @@
+# Glogchain
 The config file is config.json, which should be located in the current folder when launching.
 
 Sample content
@@ -15,3 +16,7 @@ Params
 * GlogchainWebAddr
 * TmspAddr
 * TmRpcLaddr
+
+
+# IPFS
+Need to config CORS: https://github.com/INFURA/tutorials/wiki/IPFS-and-CORS
